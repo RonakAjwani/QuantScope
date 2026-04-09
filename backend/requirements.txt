@@ -1,0 +1,42 @@
+# QuantScope Backend Dependencies
+
+# Web framework
+fastapi[standard]
+uvicorn
+
+# Data & Finance
+yfinance
+pandas
+pyarrow
+numpy
+scipy
+
+# ML / Classical
+scikit-learn
+xgboost
+lightgbm
+
+# Deep Learning
+torch
+torchvision
+
+# Time Series Forecasting
+prophet
+statsmodels
+
+# Technical Indicators
+TA-Lib
+
+# Visualization (for PDF report charts)
+matplotlib
+seaborn
+plotly
+kaleido
+
+# PDF Report Generation
+weasyprint
+
+# Utilities
+python-multipart
+pydantic
+httpx

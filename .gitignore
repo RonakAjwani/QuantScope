@@ -1,0 +1,33 @@
+# QuantScope
+
+## Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+venv/
+.env
+
+# Data & generated files
+backend/data/*.parquet
+backend/reports/*.pdf
+backend/saved_models/
+
+# Node
+node_modules/
+frontend/.next/
+frontend/out/
+.vercel
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
