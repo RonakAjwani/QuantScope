@@ -1,0 +1,2140 @@
+{
+  "Basic Materials:Other Industrial Metals & Mining:AX": [
+    {
+      "ticker": "BHP.AX",
+      "market_cap": 329787604992
+    },
+    {
+      "ticker": "FMG.AX",
+      "market_cap": 67490914304
+    }
+  ],
+  "Financial Services:Banks - Diversified:AX": [
+    {
+      "ticker": "CBA.AX",
+      "market_cap": 275499089920
+    },
+    {
+      "ticker": "WBC.AX",
+      "market_cap": 122424426496
+    },
+    {
+      "ticker": "NAB.AX",
+      "market_cap": 114004123648
+    },
+    {
+      "ticker": "ANZ.AX",
+      "market_cap": 104362311680
+    }
+  ],
+  "Healthcare:Biotechnology:AX": [
+    {
+      "ticker": "CSL.AX",
+      "market_cap": 44174839808
+    }
+  ],
+  "Consumer Cyclical:Home Improvement Retail:AX": [
+    {
+      "ticker": "WES.AX",
+      "market_cap": 89721389056
+    }
+  ],
+  "Financial Services:Capital Markets:AX": [
+    {
+      "ticker": "MQG.AX",
+      "market_cap": 91092074496
+    }
+  ],
+  "Energy:Oil & Gas Refining & Marketing:BO": [
+    {
+      "ticker": "RELIANCE.BO",
+      "market_cap": 17780137000960
+    }
+  ],
+  "Technology:Information Technology Services:BO": [
+    {
+      "ticker": "TCS.BO",
+      "market_cap": 8110666153984
+    },
+    {
+      "ticker": "INFY.BO",
+      "market_cap": 4946961891328
+    },
+    {
+      "ticker": "HCLTECH.BO",
+      "market_cap": 3188611350528
+    },
+    {
+      "ticker": "WIPRO.BO",
+      "market_cap": 2141607952384
+    },
+    {
+      "ticker": "TECHM.BO",
+      "market_cap": 1304396693504
+    }
+  ],
+  "Financial Services:Banks - Regional:BO": [
+    {
+      "ticker": "HDFCBANK.BO",
+      "market_cap": 11597178208256
+    },
+    {
+      "ticker": "SBIN.BO",
+      "market_cap": 8962929852416
+    },
+    {
+      "ticker": "ICICIBANK.BO",
+      "market_cap": 8887550869504
+    },
+    {
+      "ticker": "AXISBANK.BO",
+      "market_cap": 3903585517568
+    },
+    {
+      "ticker": "KOTAKBANK.BO",
+      "market_cap": 3792713547776
+    }
+  ],
+  "Consumer Defensive:Household & Personal Products:BO": [
+    {
+      "ticker": "HINDUNILVR.BO",
+      "market_cap": 4913347690496
+    }
+  ],
+  "Communication Services:Telecom Services:BO": [
+    {
+      "ticker": "BHARTIARTL.BO",
+      "market_cap": 11112976220160
+    }
+  ],
+  "Consumer Defensive:Tobacco:BO": [
+    {
+      "ticker": "ITC.BO",
+      "market_cap": 3469970243584
+    }
+  ],
+  "Industrials:Engineering & Construction:BO": [
+    {
+      "ticker": "LT.BO",
+      "market_cap": 5439532564480
+    }
+  ],
+  "Basic Materials:Specialty Chemicals:BO": [
+    {
+      "ticker": "ASIANPAINT.BO",
+      "market_cap": 2549621194752
+    }
+  ],
+  "Consumer Cyclical:Auto Manufacturers:BO": [
+    {
+      "ticker": "MARUTI.BO",
+      "market_cap": 4104179679232
+    },
+    {
+      "ticker": "TMCV.BO",
+      "market_cap": 1375777849344
+    }
+  ],
+  "Healthcare:Drug Manufacturers - Specialty & Generic:BO": [
+    {
+      "ticker": "SUNPHARMA.BO",
+      "market_cap": 4293489852416
+    },
+    {
+      "ticker": "DIVISLAB.BO",
+      "market_cap": 1745429331968
+    },
+    {
+      "ticker": "CIPLA.BO",
+      "market_cap": 1110738862080
+    },
+    {
+      "ticker": "DRREDDY.BO",
+      "market_cap": 1051242266624
+    }
+  ],
+  "Consumer Cyclical:Luxury Goods:BO": [
+    {
+      "ticker": "TITAN.BO",
+      "market_cap": 3625760063488
+    }
+  ],
+  "Financial Services:Credit Services:BO": [
+    {
+      "ticker": "BAJFINANCE.BO",
+      "market_cap": 5448937766912
+    }
+  ],
+  "Financial Services:Financial Conglomerates:BO": [
+    {
+      "ticker": "BAJAJFINSV.BO",
+      "market_cap": 2769815339008
+    }
+  ],
+  "Basic Materials:Building Materials:BO": [
+    {
+      "ticker": "ULTRACEMCO.BO",
+      "market_cap": 3265812234240
+    }
+  ],
+  "Utilities:Utilities - Regulated Electric:BO": [
+    {
+      "ticker": "NTPC.BO",
+      "market_cap": 3555282649088
+    },
+    {
+      "ticker": "POWERGRID.BO",
+      "market_cap": 2652067069952
+    }
+  ],
+  "Consumer Defensive:Packaged Foods:BO": [
+    {
+      "ticker": "NESTLEIND.BO",
+      "market_cap": 2685474701312
+    }
+  ],
+  "Energy:Oil & Gas Integrated:BO": [
+    {
+      "ticker": "ONGC.BO",
+      "market_cap": 3369627811840
+    }
+  ],
+  "Basic Materials:Steel:BO": [
+    {
+      "ticker": "JSWSTEEL.BO",
+      "market_cap": 3202355036160
+    },
+    {
+      "ticker": "TATASTEEL.BO",
+      "market_cap": 2641977409536
+    }
+  ],
+  "Financial Services:Insurance - Life:BO": [
+    {
+      "ticker": "HDFCLIFE.BO",
+      "market_cap": 1239217078272
+    }
+  ],
+  "Technology:Software - Application:DE": [
+    {
+      "ticker": "SAP.DE",
+      "market_cap": 184194105344
+    }
+  ],
+  "Industrials:Specialty Industrial Machinery:DE": [
+    {
+      "ticker": "SIE.DE",
+      "market_cap": 210288361472
+    }
+  ],
+  "Financial Services:Insurance - Diversified:DE": [
+    {
+      "ticker": "ALV.DE",
+      "market_cap": 140563496960
+    }
+  ],
+  "Communication Services:Telecom Services:DE": [
+    {
+      "ticker": "DTE.DE",
+      "market_cap": 137980411904
+    }
+  ],
+  "Basic Materials:Chemicals:DE": [
+    {
+      "ticker": "BAS.DE",
+      "market_cap": 44782231552
+    }
+  ],
+  "Healthcare:Drug Manufacturers - General:DE": [
+    {
+      "ticker": "BAYN.DE",
+      "market_cap": 33648023552
+    }
+  ],
+  "Consumer Cyclical:Auto Manufacturers:DE": [
+    {
+      "ticker": "MBG.DE",
+      "market_cap": 47904804864
+    },
+    {
+      "ticker": "BMW.DE",
+      "market_cap": 43494666240
+    }
+  ],
+  "Healthcare:Drug Manufacturers - Specialty & Generic:DE": [
+    {
+      "ticker": "MRK.DE",
+      "market_cap": 57716764672
+    }
+  ],
+  "Consumer Cyclical:Footwear & Accessories:DE": [
+    {
+      "ticker": "ADS.DE",
+      "market_cap": 29138429952
+    }
+  ],
+  "Technology:Semiconductors:DE": [
+    {
+      "ticker": "IFX.DE",
+      "market_cap": 111237169152
+    }
+  ],
+  "Communication Services:Internet Content & Information:HK": [
+    {
+      "ticker": "0700.HK",
+      "market_cap": 4209559207936
+    }
+  ],
+  "Consumer Cyclical:Internet Retail:HK": [
+    {
+      "ticker": "9988.HK",
+      "market_cap": 2429842882560
+    }
+  ],
+  "Financial Services:Banks - Diversified:HK": [
+    {
+      "ticker": "0005.HK",
+      "market_cap": 2519071719424
+    }
+  ],
+  "Financial Services:Insurance - Life:HK": [
+    {
+      "ticker": "2318.HK",
+      "market_cap": 1046621716480
+    },
+    {
+      "ticker": "1299.HK",
+      "market_cap": 851449217024
+    }
+  ],
+  "Communication Services:Telecom Services:HK": [
+    {
+      "ticker": "0941.HK",
+      "market_cap": 1851696218112
+    }
+  ],
+  "Financial Services:Financial Data & Stock Exchanges:HK": [
+    {
+      "ticker": "0388.HK",
+      "market_cap": 517494341632
+    }
+  ],
+  "Technology:Electronic Components:HK": [
+    {
+      "ticker": "2382.HK",
+      "market_cap": 90015858688
+    }
+  ],
+  "Technology:Consumer Electronics:KS": [
+    {
+      "ticker": "005930.KS",
+      "market_cap": 2367246118682624
+    },
+    {
+      "ticker": "003550.KS",
+      "market_cap": 21588447592448
+    }
+  ],
+  "Technology:Semiconductors:KS": [
+    {
+      "ticker": "000660.KS",
+      "market_cap": 1675257630949376
+    }
+  ],
+  "Communication Services:Internet Content & Information:KS": [
+    {
+      "ticker": "035420.KS",
+      "market_cap": 41930490642432
+    },
+    {
+      "ticker": "035720.KS",
+      "market_cap": 18751099502592
+    }
+  ],
+  "Basic Materials:Chemicals:KS": [
+    {
+      "ticker": "051910.KS",
+      "market_cap": 27787662458880
+    }
+  ],
+  "Industrials:Electrical Equipment & Parts:KS": [
+    {
+      "ticker": "006400.KS",
+      "market_cap": 47373564772352
+    }
+  ],
+  "Energy:Oil & Gas Integrated:L": [
+    {
+      "ticker": "SHEL.L",
+      "market_cap": 181107949568
+    },
+    {
+      "ticker": "BP.L",
+      "market_cap": 84019175424
+    }
+  ],
+  "Healthcare:Drug Manufacturers - General:L": [
+    {
+      "ticker": "AZN.L",
+      "market_cap": 203595333632
+    },
+    {
+      "ticker": "GSK.L",
+      "market_cap": 74313752576
+    }
+  ],
+  "Financial Services:Banks - Diversified:L": [
+    {
+      "ticker": "HSBA.L",
+      "market_cap": 239354707968
+    }
+  ],
+  "Consumer Defensive:Household & Personal Products:L": [
+    {
+      "ticker": "ULVR.L",
+      "market_cap": 89638371328
+    }
+  ],
+  "Consumer Defensive:Beverages - Wineries & Distilleries:L": [
+    {
+      "ticker": "DGE.L",
+      "market_cap": 32842569728
+    }
+  ],
+  "Basic Materials:Other Industrial Metals & Mining:L": [
+    {
+      "ticker": "RIO.L",
+      "market_cap": 130994618368
+    }
+  ],
+  "Financial Services:Financial Data & Stock Exchanges:L": [
+    {
+      "ticker": "LSEG.L",
+      "market_cap": 43145965568
+    }
+  ],
+  "Industrials:Specialty Business Services:L": [
+    {
+      "ticker": "REL.L",
+      "market_cap": 43538894848
+    }
+  ],
+  "Consumer Defensive:Tobacco:L": [
+    {
+      "ticker": "BATS.L",
+      "market_cap": 96683884544
+    }
+  ],
+  "Communication Services:Telecom Services:L": [
+    {
+      "ticker": "VOD.L",
+      "market_cap": 26077784064
+    }
+  ],
+  "Energy:Oil & Gas Refining & Marketing:NS": [
+    {
+      "ticker": "RELIANCE.NS",
+      "market_cap": 17770842423296
+    },
+    {
+      "ticker": "BPCL.NS",
+      "market_cap": 1248022102016
+    }
+  ],
+  "Technology:Information Technology Services:NS": [
+    {
+      "ticker": "TCS.NS",
+      "market_cap": 8110666153984
+    },
+    {
+      "ticker": "INFY.NS",
+      "market_cap": 4949824503808
+    },
+    {
+      "ticker": "HCLTECH.NS",
+      "market_cap": 3189964275712
+    },
+    {
+      "ticker": "WIPRO.NS",
+      "market_cap": 2141083533312
+    },
+    {
+      "ticker": "TECHM.NS",
+      "market_cap": 1304043454464
+    }
+  ],
+  "Financial Services:Banks - Regional:NS": [
+    {
+      "ticker": "HDFCBANK.NS",
+      "market_cap": 11604357808128
+    },
+    {
+      "ticker": "SBIN.NS",
+      "market_cap": 8957852647424
+    },
+    {
+      "ticker": "ICICIBANK.NS",
+      "market_cap": 8904689844224
+    },
+    {
+      "ticker": "AXISBANK.NS",
+      "market_cap": 3903585517568
+    },
+    {
+      "ticker": "KOTAKBANK.NS",
+      "market_cap": 3789603209216
+    },
+    {
+      "ticker": "BANKBARODA.NS",
+      "market_cap": 1390320812032
+    },
+    {
+      "ticker": "INDUSINDBK.NS",
+      "market_cap": 701180542976
+    }
+  ],
+  "Consumer Defensive:Household & Personal Products:NS": [
+    {
+      "ticker": "HINDUNILVR.NS",
+      "market_cap": 4912055844864
+    }
+  ],
+  "Communication Services:Telecom Services:NS": [
+    {
+      "ticker": "BHARTIARTL.NS",
+      "market_cap": 11111453687808
+    }
+  ],
+  "Consumer Defensive:Tobacco:NS": [
+    {
+      "ticker": "ITC.NS",
+      "market_cap": 3470662828032
+    }
+  ],
+  "Industrials:Engineering & Construction:NS": [
+    {
+      "ticker": "LT.NS",
+      "market_cap": 5438291574784
+    }
+  ],
+  "Basic Materials:Specialty Chemicals:NS": [
+    {
+      "ticker": "ASIANPAINT.NS",
+      "market_cap": 2552294539264
+    }
+  ],
+  "Consumer Cyclical:Auto Manufacturers:NS": [
+    {
+      "ticker": "MARUTI.NS",
+      "market_cap": 4101066981376
+    },
+    {
+      "ticker": "M&M.NS",
+      "market_cap": 3615615352832
+    },
+    {
+      "ticker": "EICHERMOT.NS",
+      "market_cap": 1957167366144
+    },
+    {
+      "ticker": "TMCV.NS",
+      "market_cap": 1377066680320
+    },
+    {
+      "ticker": "HEROMOTOCO.NS",
+      "market_cap": 968629944320
+    }
+  ],
+  "Healthcare:Drug Manufacturers - Specialty & Generic:NS": [
+    {
+      "ticker": "SUNPHARMA.NS",
+      "market_cap": 4291210510336
+    },
+    {
+      "ticker": "DIVISLAB.NS",
+      "market_cap": 1745854136320
+    },
+    {
+      "ticker": "CIPLA.NS",
+      "market_cap": 1110887366656
+    },
+    {
+      "ticker": "DRREDDY.NS",
+      "market_cap": 1051635744768
+    }
+  ],
+  "Consumer Cyclical:Luxury Goods:NS": [
+    {
+      "ticker": "TITAN.NS",
+      "market_cap": 3626950721536
+    }
+  ],
+  "Financial Services:Credit Services:NS": [
+    {
+      "ticker": "BAJFINANCE.NS",
+      "market_cap": 5451833933824
+    }
+  ],
+  "Financial Services:Financial Conglomerates:NS": [
+    {
+      "ticker": "BAJAJFINSV.NS",
+      "market_cap": 2772452769792
+    }
+  ],
+  "Basic Materials:Building Materials:NS": [
+    {
+      "ticker": "ULTRACEMCO.NS",
+      "market_cap": 3265577091072
+    },
+    {
+      "ticker": "GRASIM.NS",
+      "market_cap": 2103420780544
+    }
+  ],
+  "Utilities:Utilities - Regulated Electric:NS": [
+    {
+      "ticker": "NTPC.NS",
+      "market_cap": 3556737286144
+    },
+    {
+      "ticker": "POWERGRID.NS",
+      "market_cap": 2651136983040
+    }
+  ],
+  "Consumer Defensive:Packaged Foods:NS": [
+    {
+      "ticker": "NESTLEIND.NS",
+      "market_cap": 2683249360896
+    },
+    {
+      "ticker": "BRITANNIA.NS",
+      "market_cap": 1219756949504
+    },
+    {
+      "ticker": "TATACONSUM.NS",
+      "market_cap": 1132146720768
+    }
+  ],
+  "Energy:Oil & Gas Integrated:NS": [
+    {
+      "ticker": "ONGC.NS",
+      "market_cap": 3368369782784
+    }
+  ],
+  "Basic Materials:Steel:NS": [
+    {
+      "ticker": "JSWSTEEL.NS",
+      "market_cap": 3204307484672
+    },
+    {
+      "ticker": "TATASTEEL.NS",
+      "market_cap": 2642659770368
+    }
+  ],
+  "Energy:Thermal Coal:NS": [
+    {
+      "ticker": "ADANIENT.NS",
+      "market_cap": 4013887062016
+    },
+    {
+      "ticker": "COALINDIA.NS",
+      "market_cap": 2910656659456
+    }
+  ],
+  "Industrials:Marine Shipping:NS": [
+    {
+      "ticker": "ADANIPORTS.NS",
+      "market_cap": 4155881553920
+    }
+  ],
+  "Financial Services:Insurance - Life:NS": [
+    {
+      "ticker": "SBILIFE.NS",
+      "market_cap": 1789858545664
+    },
+    {
+      "ticker": "HDFCLIFE.NS",
+      "market_cap": 1239217078272
+    }
+  ],
+  "Healthcare:Medical Care Facilities:NS": [
+    {
+      "ticker": "APOLLOHOSP.NS",
+      "market_cap": 1192046755840
+    }
+  ],
+  "Basic Materials:Agricultural Inputs:NS": [
+    {
+      "ticker": "UPL.NS",
+      "market_cap": 546095824896
+    }
+  ],
+  "Basic Materials:Aluminum:NS": [
+    {
+      "ticker": "HINDALCO.NS",
+      "market_cap": 2546754912256
+    }
+  ],
+  "Basic Materials:Other Industrial Metals & Mining:NS": [
+    {
+      "ticker": "VEDL.NS",
+      "market_cap": 1281555955712
+    }
+  ],
+  "Consumer Cyclical:Luxury Goods:PA": [
+    {
+      "ticker": "MC.PA",
+      "market_cap": 231598702592
+    }
+  ],
+  "Consumer Defensive:Household & Personal Products:PA": [
+    {
+      "ticker": "OR.PA",
+      "market_cap": 199101775872
+    }
+  ],
+  "Healthcare:Drug Manufacturers - General:PA": [
+    {
+      "ticker": "SAN.PA",
+      "market_cap": 88018853888
+    }
+  ],
+  "Basic Materials:Specialty Chemicals:PA": [
+    {
+      "ticker": "AI.PA",
+      "market_cap": 103956496384
+    }
+  ],
+  "Industrials:Specialty Industrial Machinery:PA": [
+    {
+      "ticker": "SU.PA",
+      "market_cap": 158216978432
+    }
+  ],
+  "Consumer Defensive:Packaged Foods:PA": [
+    {
+      "ticker": "BN.PA",
+      "market_cap": 41828270080
+    }
+  ],
+  "Financial Services:Insurance - Diversified:PA": [
+    {
+      "ticker": "CS.PA",
+      "market_cap": 79761899520
+    }
+  ],
+  "Energy:Oil & Gas Integrated:SA": [
+    {
+      "ticker": "PETR4.SA",
+      "market_cap": 566624780288
+    }
+  ],
+  "Basic Materials:Other Industrial Metals & Mining:SA": [
+    {
+      "ticker": "VALE3.SA",
+      "market_cap": 350217863168
+    }
+  ],
+  "Financial Services:Banks - Regional:SA": [
+    {
+      "ticker": "ITUB4.SA",
+      "market_cap": 431275016192
+    },
+    {
+      "ticker": "BBDC4.SA",
+      "market_cap": 185093177344
+    }
+  ],
+  "Consumer Defensive:Beverages - Brewers:SA": [
+    {
+      "ticker": "ABEV3.SA",
+      "market_cap": 251654733824
+    }
+  ],
+  "Industrials:Electrical Equipment & Parts:SA": [
+    {
+      "ticker": "WEGE3.SA",
+      "market_cap": 176728342528
+    }
+  ],
+  "Industrials:Rental & Leasing Services:SA": [
+    {
+      "ticker": "RENT3.SA",
+      "market_cap": 44981268480
+    }
+  ],
+  "Consumer Cyclical:Auto Manufacturers:T": [
+    {
+      "ticker": "7203.T",
+      "market_cap": 37549179404288
+    },
+    {
+      "ticker": "7267.T",
+      "market_cap": 5825246527488
+    }
+  ],
+  "Technology:Consumer Electronics:T": [
+    {
+      "ticker": "6758.T",
+      "market_cap": 21381274140672
+    }
+  ],
+  "Communication Services:Telecom Services:T": [
+    {
+      "ticker": "9984.T",
+      "market_cap": 47386550337536
+    },
+    {
+      "ticker": "9432.T",
+      "market_cap": 12034411331584
+    }
+  ],
+  "Financial Services:Banks - Diversified:T": [
+    {
+      "ticker": "8306.T",
+      "market_cap": 35375590408192
+    }
+  ],
+  "Technology:Scientific & Technical Instruments:T": [
+    {
+      "ticker": "6861.T",
+      "market_cap": 19554801549312
+    }
+  ],
+  "Industrials:Conglomerates:T": [
+    {
+      "ticker": "6501.T",
+      "market_cap": 23733198651392
+    }
+  ],
+  "Consumer Cyclical:Auto Parts:T": [
+    {
+      "ticker": "6902.T",
+      "market_cap": 5184674070528
+    }
+  ],
+  "Healthcare:Drug Manufacturers - Specialty & Generic:T": [
+    {
+      "ticker": "4502.T",
+      "market_cap": 7501064962048
+    }
+  ],
+  "Financial Services:Banks - Diversified:TO": [
+    {
+      "ticker": "RY.TO",
+      "market_cap": 369340743680
+    },
+    {
+      "ticker": "TD.TO",
+      "market_cap": 260098899968
+    },
+    {
+      "ticker": "BMO.TO",
+      "market_cap": 160465453056
+    },
+    {
+      "ticker": "BNS.TO",
+      "market_cap": 137553477632
+    }
+  ],
+  "Energy:Oil & Gas Midstream:TO": [
+    {
+      "ticker": "ENB.TO",
+      "market_cap": 172424658944
+    }
+  ],
+  "Industrials:Railroads:TO": [
+    {
+      "ticker": "CP.TO",
+      "market_cap": 112165494784
+    },
+    {
+      "ticker": "CNR.TO",
+      "market_cap": 102715580416
+    }
+  ],
+  "Energy:Oil & Gas Integrated:TO": [
+    {
+      "ticker": "SU.TO",
+      "market_cap": 108321562624
+    }
+  ],
+  "Technology:Consumer Electronics:US": [
+    {
+      "ticker": "AAPL",
+      "market_cap": 4628353122304
+    }
+  ],
+  "Technology:Software - Infrastructure:US": [
+    {
+      "ticker": "MSFT",
+      "market_cap": 3209009561600
+    },
+    {
+      "ticker": "ORCL",
+      "market_cap": 669716119552
+    },
+    {
+      "ticker": "PANW",
+      "market_cap": 229440012288
+    }
+  ],
+  "Consumer Cyclical:Internet Retail:US": [
+    {
+      "ticker": "AMZN",
+      "market_cap": 2745806094336
+    }
+  ],
+  "Technology:Semiconductors:US": [
+    {
+      "ticker": "NVDA",
+      "market_cap": 5230404042752
+    },
+    {
+      "ticker": "AVGO",
+      "market_cap": 2260472692736
+    },
+    {
+      "ticker": "AMD",
+      "market_cap": 871753777152
+    },
+    {
+      "ticker": "INTC",
+      "market_cap": 574572331008
+    },
+    {
+      "ticker": "TXN",
+      "market_cap": 277737570304
+    },
+    {
+      "ticker": "QCOM",
+      "market_cap": 260712169472
+    },
+    {
+      "ticker": "ADI",
+      "market_cap": 206929182720
+    }
+  ],
+  "Communication Services:Internet Content & Information:US": [
+    {
+      "ticker": "GOOGL",
+      "market_cap": 4412020883456
+    },
+    {
+      "ticker": "META",
+      "market_cap": 1564303294464
+    }
+  ],
+  "Financial Services:Insurance - Diversified:US": [
+    {
+      "ticker": "BRK-B",
+      "market_cap": 1023976275968
+    }
+  ],
+  "Financial Services:Banks - Diversified:US": [
+    {
+      "ticker": "JPM",
+      "market_cap": 803344285696
+    },
+    {
+      "ticker": "C",
+      "market_cap": 221980835840
+    }
+  ],
+  "Financial Services:Credit Services:US": [
+    {
+      "ticker": "V",
+      "market_cap": 591860662272
+    },
+    {
+      "ticker": "MA",
+      "market_cap": 414718918656
+    },
+    {
+      "ticker": "AXP",
+      "market_cap": 208727080960
+    },
+    {
+      "ticker": "PYPL",
+      "market_cap": 38089314304
+    }
+  ],
+  "Healthcare:Healthcare Plans:US": [
+    {
+      "ticker": "UNH",
+      "market_cap": 350280351744
+    },
+    {
+      "ticker": "CI",
+      "market_cap": 72173699072
+    }
+  ],
+  "Energy:Oil & Gas Integrated:US": [
+    {
+      "ticker": "XOM",
+      "market_cap": 633140674560
+    },
+    {
+      "ticker": "CVX",
+      "market_cap": 377905676288
+    }
+  ],
+  "Healthcare:Drug Manufacturers - General:US": [
+    {
+      "ticker": "LLY",
+      "market_cap": 962434170880
+    },
+    {
+      "ticker": "JNJ",
+      "market_cap": 539746172928
+    },
+    {
+      "ticker": "ABBV",
+      "market_cap": 385461190656
+    },
+    {
+      "ticker": "MRK",
+      "market_cap": 287956828160
+    },
+    {
+      "ticker": "GILD",
+      "market_cap": 159442403328
+    }
+  ],
+  "Consumer Defensive:Discount Stores:US": [
+    {
+      "ticker": "WMT",
+      "market_cap": 923455520768
+    },
+    {
+      "ticker": "COST",
+      "market_cap": 427975475200
+    }
+  ],
+  "Consumer Defensive:Household & Personal Products:US": [
+    {
+      "ticker": "PG",
+      "market_cap": 331056906240
+    },
+    {
+      "ticker": "CL",
+      "market_cap": 68796276736
+    }
+  ],
+  "Consumer Cyclical:Home Improvement Retail:US": [
+    {
+      "ticker": "HD",
+      "market_cap": 309953724416
+    },
+    {
+      "ticker": "LOW",
+      "market_cap": 115511263232
+    }
+  ],
+  "Consumer Defensive:Beverages - Non-Alcoholic:US": [
+    {
+      "ticker": "KO",
+      "market_cap": 338949570560
+    },
+    {
+      "ticker": "PEP",
+      "market_cap": 194556706816
+    }
+  ],
+  "Healthcare:Diagnostics & Research:US": [
+    {
+      "ticker": "TMO",
+      "market_cap": 175304998912
+    },
+    {
+      "ticker": "DHR",
+      "market_cap": 123378581504
+    }
+  ],
+  "Consumer Cyclical:Restaurants:US": [
+    {
+      "ticker": "MCD",
+      "market_cap": 195534749696
+    },
+    {
+      "ticker": "SBUX",
+      "market_cap": 110835818496
+    }
+  ],
+  "Technology:Communication Equipment:US": [
+    {
+      "ticker": "CSCO",
+      "market_cap": 497665245184
+    }
+  ],
+  "Technology:Information Technology Services:US": [
+    {
+      "ticker": "IBM",
+      "market_cap": 288760987648
+    },
+    {
+      "ticker": "ACN",
+      "market_cap": 109553606656
+    }
+  ],
+  "Healthcare:Medical Devices:US": [
+    {
+      "ticker": "ABT",
+      "market_cap": 152077697024
+    },
+    {
+      "ticker": "SYK",
+      "market_cap": 113551466496
+    },
+    {
+      "ticker": "BSX",
+      "market_cap": 71731503104
+    }
+  ],
+  "Communication Services:Telecom Services:US": [
+    {
+      "ticker": "VZ",
+      "market_cap": 196313907200
+    },
+    {
+      "ticker": "CMCSA",
+      "market_cap": 87466016768
+    }
+  ],
+  "Utilities:Utilities - Regulated Electric:US": [
+    {
+      "ticker": "NEE",
+      "market_cap": 179362070528
+    },
+    {
+      "ticker": "SO",
+      "market_cap": 103576420352
+    },
+    {
+      "ticker": "DUK",
+      "market_cap": 95913721856
+    }
+  ],
+  "Technology:Software - Application:US": [
+    {
+      "ticker": "CRM",
+      "market_cap": 158345461760
+    },
+    {
+      "ticker": "ADBE",
+      "market_cap": 102691053568
+    },
+    {
+      "ticker": "ADP",
+      "market_cap": 90136084480
+    }
+  ],
+  "Consumer Defensive:Tobacco:US": [
+    {
+      "ticker": "PM",
+      "market_cap": 277602729984
+    }
+  ],
+  "Consumer Cyclical:Footwear & Accessories:US": [
+    {
+      "ticker": "NKE",
+      "market_cap": 64655527936
+    }
+  ],
+  "Industrials:Conglomerates:US": [
+    {
+      "ticker": "HON",
+      "market_cap": 148613840896
+    }
+  ],
+  "Industrials:Integrated Freight & Logistics:US": [
+    {
+      "ticker": "UPS",
+      "market_cap": 93050183680
+    }
+  ],
+  "Industrials:Farm & Heavy Construction Machinery:US": [
+    {
+      "ticker": "CAT",
+      "market_cap": 426001530880
+    },
+    {
+      "ticker": "DE",
+      "market_cap": 157662986240
+    }
+  ],
+  "Industrials:Aerospace & Defense:US": [
+    {
+      "ticker": "GE",
+      "market_cap": 326916767744
+    },
+    {
+      "ticker": "BA",
+      "market_cap": 170166894592
+    }
+  ],
+  "Financial Services:Capital Markets:US": [
+    {
+      "ticker": "GS",
+      "market_cap": 307611598848
+    },
+    {
+      "ticker": "SCHW",
+      "market_cap": 151096082432
+    }
+  ],
+  "Financial Services:Asset Management:US": [
+    {
+      "ticker": "BLK",
+      "market_cap": 153060704256
+    }
+  ],
+  "Technology:Semiconductor Equipment & Materials:US": [
+    {
+      "ticker": "LRCX",
+      "market_cap": 421479940096
+    },
+    {
+      "ticker": "AMAT",
+      "market_cap": 392859058176
+    }
+  ],
+  "Consumer Cyclical:Travel Services:US": [
+    {
+      "ticker": "BKNG",
+      "market_cap": 129017266176
+    }
+  ],
+  "Consumer Defensive:Confectioners:US": [
+    {
+      "ticker": "MDLZ",
+      "market_cap": 79143428096
+    }
+  ],
+  "Healthcare:Medical Instruments & Supplies:US": [
+    {
+      "ticker": "ISRG",
+      "market_cap": 142019297280
+    }
+  ],
+  "Healthcare:Biotechnology:US": [
+    {
+      "ticker": "VRTX",
+      "market_cap": 107381268480
+    },
+    {
+      "ticker": "REGN",
+      "market_cap": 64351244288
+    }
+  ],
+  "Financial Services:Insurance - Property & Casualty:US": [
+    {
+      "ticker": "CB",
+      "market_cap": 122175930368
+    }
+  ],
+  "Real Estate:REIT - Industrial:US": [
+    {
+      "ticker": "PLD",
+      "market_cap": 131846569984
+    }
+  ],
+  "Financial Services:Banks - Regional:US": [
+    {
+      "ticker": "PNC",
+      "market_cap": 88223752192
+    },
+    {
+      "ticker": "USB",
+      "market_cap": 83621478400
+    }
+  ],
+  "Consumer Cyclical:Auto Manufacturers:US": [
+    {
+      "ticker": "TSLA",
+      "market_cap": 1603356065792
+    }
+  ],
+  "Communication Services:Entertainment:US": [
+    {
+      "ticker": "NFLX",
+      "market_cap": 345685524480
+    },
+    {
+      "ticker": "DIS",
+      "market_cap": 175101132800
+    }
+  ],
+  "Energy:Oil & Gas E&P:US": [
+    {
+      "ticker": "COP",
+      "market_cap": 143734325248
+    },
+    {
+      "ticker": "EOG",
+      "market_cap": 74850287616
+    }
+  ],
+  "Energy:Oil & Gas Equipment & Services:US": [
+    {
+      "ticker": "SLB",
+      "market_cap": 84396007424
+    }
+  ],
+  "Basic Materials:Other Industrial Metals & Mining:GLOBAL": [
+    {
+      "ticker": "VEDL.NS",
+      "market_cap": 1281555955712
+    },
+    {
+      "ticker": "VALE3.SA",
+      "market_cap": 350217863168
+    },
+    {
+      "ticker": "BHP.AX",
+      "market_cap": 329787604992
+    },
+    {
+      "ticker": "RIO.L",
+      "market_cap": 130994618368
+    },
+    {
+      "ticker": "FMG.AX",
+      "market_cap": 67490914304
+    }
+  ],
+  "Financial Services:Banks - Diversified:GLOBAL": [
+    {
+      "ticker": "8306.T",
+      "market_cap": 35375590408192
+    },
+    {
+      "ticker": "0005.HK",
+      "market_cap": 2519071719424
+    },
+    {
+      "ticker": "JPM",
+      "market_cap": 803344285696
+    },
+    {
+      "ticker": "RY.TO",
+      "market_cap": 369340743680
+    },
+    {
+      "ticker": "CBA.AX",
+      "market_cap": 275499089920
+    }
+  ],
+  "Healthcare:Biotechnology:GLOBAL": [
+    {
+      "ticker": "VRTX",
+      "market_cap": 107381268480
+    },
+    {
+      "ticker": "REGN",
+      "market_cap": 64351244288
+    },
+    {
+      "ticker": "CSL.AX",
+      "market_cap": 44174839808
+    }
+  ],
+  "Consumer Cyclical:Home Improvement Retail:GLOBAL": [
+    {
+      "ticker": "HD",
+      "market_cap": 309953724416
+    },
+    {
+      "ticker": "LOW",
+      "market_cap": 115511263232
+    },
+    {
+      "ticker": "WES.AX",
+      "market_cap": 89721389056
+    }
+  ],
+  "Financial Services:Capital Markets:GLOBAL": [
+    {
+      "ticker": "GS",
+      "market_cap": 307611598848
+    },
+    {
+      "ticker": "SCHW",
+      "market_cap": 151096082432
+    },
+    {
+      "ticker": "MQG.AX",
+      "market_cap": 91092074496
+    }
+  ],
+  "Energy:Oil & Gas Refining & Marketing:GLOBAL": [
+    {
+      "ticker": "RELIANCE.BO",
+      "market_cap": 17780137000960
+    },
+    {
+      "ticker": "BPCL.NS",
+      "market_cap": 1248022102016
+    }
+  ],
+  "Technology:Information Technology Services:GLOBAL": [
+    {
+      "ticker": "TCS.BO",
+      "market_cap": 8110666153984
+    },
+    {
+      "ticker": "INFY.NS",
+      "market_cap": 4949824503808
+    },
+    {
+      "ticker": "HCLTECH.NS",
+      "market_cap": 3189964275712
+    },
+    {
+      "ticker": "WIPRO.BO",
+      "market_cap": 2141607952384
+    },
+    {
+      "ticker": "TECHM.BO",
+      "market_cap": 1304396693504
+    }
+  ],
+  "Financial Services:Banks - Regional:GLOBAL": [
+    {
+      "ticker": "HDFCBANK.NS",
+      "market_cap": 11604357808128
+    },
+    {
+      "ticker": "SBIN.BO",
+      "market_cap": 8962929852416
+    },
+    {
+      "ticker": "ICICIBANK.NS",
+      "market_cap": 8904689844224
+    },
+    {
+      "ticker": "AXISBANK.BO",
+      "market_cap": 3903585517568
+    },
+    {
+      "ticker": "KOTAKBANK.BO",
+      "market_cap": 3792713547776
+    }
+  ],
+  "Consumer Defensive:Household & Personal Products:GLOBAL": [
+    {
+      "ticker": "HINDUNILVR.BO",
+      "market_cap": 4913347690496
+    },
+    {
+      "ticker": "PG",
+      "market_cap": 331056906240
+    },
+    {
+      "ticker": "OR.PA",
+      "market_cap": 199101775872
+    },
+    {
+      "ticker": "ULVR.L",
+      "market_cap": 89638371328
+    },
+    {
+      "ticker": "CL",
+      "market_cap": 68796276736
+    }
+  ],
+  "Communication Services:Telecom Services:GLOBAL": [
+    {
+      "ticker": "9984.T",
+      "market_cap": 47386550337536
+    },
+    {
+      "ticker": "9432.T",
+      "market_cap": 12034411331584
+    },
+    {
+      "ticker": "BHARTIARTL.BO",
+      "market_cap": 11112976220160
+    },
+    {
+      "ticker": "0941.HK",
+      "market_cap": 1851696218112
+    },
+    {
+      "ticker": "VZ",
+      "market_cap": 196313907200
+    }
+  ],
+  "Consumer Defensive:Tobacco:GLOBAL": [
+    {
+      "ticker": "ITC.NS",
+      "market_cap": 3470662828032
+    },
+    {
+      "ticker": "PM",
+      "market_cap": 277602729984
+    },
+    {
+      "ticker": "BATS.L",
+      "market_cap": 96683884544
+    }
+  ],
+  "Industrials:Engineering & Construction:GLOBAL": [
+    {
+      "ticker": "LT.BO",
+      "market_cap": 5439532564480
+    }
+  ],
+  "Basic Materials:Specialty Chemicals:GLOBAL": [
+    {
+      "ticker": "ASIANPAINT.NS",
+      "market_cap": 2552294539264
+    },
+    {
+      "ticker": "AI.PA",
+      "market_cap": 103956496384
+    }
+  ],
+  "Consumer Cyclical:Auto Manufacturers:GLOBAL": [
+    {
+      "ticker": "7203.T",
+      "market_cap": 37549179404288
+    },
+    {
+      "ticker": "7267.T",
+      "market_cap": 5825246527488
+    },
+    {
+      "ticker": "MARUTI.BO",
+      "market_cap": 4104179679232
+    },
+    {
+      "ticker": "M&M.NS",
+      "market_cap": 3615615352832
+    },
+    {
+      "ticker": "EICHERMOT.NS",
+      "market_cap": 1957167366144
+    }
+  ],
+  "Healthcare:Drug Manufacturers - Specialty & Generic:GLOBAL": [
+    {
+      "ticker": "4502.T",
+      "market_cap": 7501064962048
+    },
+    {
+      "ticker": "SUNPHARMA.BO",
+      "market_cap": 4293489852416
+    },
+    {
+      "ticker": "DIVISLAB.NS",
+      "market_cap": 1745854136320
+    },
+    {
+      "ticker": "CIPLA.NS",
+      "market_cap": 1110887366656
+    },
+    {
+      "ticker": "DRREDDY.NS",
+      "market_cap": 1051635744768
+    }
+  ],
+  "Consumer Cyclical:Luxury Goods:GLOBAL": [
+    {
+      "ticker": "TITAN.NS",
+      "market_cap": 3626950721536
+    },
+    {
+      "ticker": "MC.PA",
+      "market_cap": 231598702592
+    }
+  ],
+  "Financial Services:Credit Services:GLOBAL": [
+    {
+      "ticker": "BAJFINANCE.NS",
+      "market_cap": 5451833933824
+    },
+    {
+      "ticker": "V",
+      "market_cap": 591860662272
+    },
+    {
+      "ticker": "MA",
+      "market_cap": 414718918656
+    },
+    {
+      "ticker": "AXP",
+      "market_cap": 208727080960
+    },
+    {
+      "ticker": "PYPL",
+      "market_cap": 38089314304
+    }
+  ],
+  "Financial Services:Financial Conglomerates:GLOBAL": [
+    {
+      "ticker": "BAJAJFINSV.NS",
+      "market_cap": 2772452769792
+    }
+  ],
+  "Basic Materials:Building Materials:GLOBAL": [
+    {
+      "ticker": "ULTRACEMCO.BO",
+      "market_cap": 3265812234240
+    },
+    {
+      "ticker": "GRASIM.NS",
+      "market_cap": 2103420780544
+    }
+  ],
+  "Utilities:Utilities - Regulated Electric:GLOBAL": [
+    {
+      "ticker": "NTPC.NS",
+      "market_cap": 3556737286144
+    },
+    {
+      "ticker": "POWERGRID.BO",
+      "market_cap": 2652067069952
+    },
+    {
+      "ticker": "NEE",
+      "market_cap": 179362070528
+    },
+    {
+      "ticker": "SO",
+      "market_cap": 103576420352
+    },
+    {
+      "ticker": "DUK",
+      "market_cap": 95913721856
+    }
+  ],
+  "Consumer Defensive:Packaged Foods:GLOBAL": [
+    {
+      "ticker": "NESTLEIND.BO",
+      "market_cap": 2685474701312
+    },
+    {
+      "ticker": "BRITANNIA.NS",
+      "market_cap": 1219756949504
+    },
+    {
+      "ticker": "TATACONSUM.NS",
+      "market_cap": 1132146720768
+    },
+    {
+      "ticker": "BN.PA",
+      "market_cap": 41828270080
+    }
+  ],
+  "Energy:Oil & Gas Integrated:GLOBAL": [
+    {
+      "ticker": "ONGC.BO",
+      "market_cap": 3369627811840
+    },
+    {
+      "ticker": "XOM",
+      "market_cap": 633140674560
+    },
+    {
+      "ticker": "PETR4.SA",
+      "market_cap": 566624780288
+    },
+    {
+      "ticker": "CVX",
+      "market_cap": 377905676288
+    },
+    {
+      "ticker": "SHEL.L",
+      "market_cap": 181107949568
+    }
+  ],
+  "Basic Materials:Steel:GLOBAL": [
+    {
+      "ticker": "JSWSTEEL.NS",
+      "market_cap": 3204307484672
+    },
+    {
+      "ticker": "TATASTEEL.NS",
+      "market_cap": 2642659770368
+    }
+  ],
+  "Financial Services:Insurance - Life:GLOBAL": [
+    {
+      "ticker": "SBILIFE.NS",
+      "market_cap": 1789858545664
+    },
+    {
+      "ticker": "HDFCLIFE.BO",
+      "market_cap": 1239217078272
+    },
+    {
+      "ticker": "2318.HK",
+      "market_cap": 1046621716480
+    },
+    {
+      "ticker": "1299.HK",
+      "market_cap": 851449217024
+    }
+  ],
+  "Technology:Software - Application:GLOBAL": [
+    {
+      "ticker": "SAP.DE",
+      "market_cap": 184194105344
+    },
+    {
+      "ticker": "CRM",
+      "market_cap": 158345461760
+    },
+    {
+      "ticker": "ADBE",
+      "market_cap": 102691053568
+    },
+    {
+      "ticker": "ADP",
+      "market_cap": 90136084480
+    }
+  ],
+  "Industrials:Specialty Industrial Machinery:GLOBAL": [
+    {
+      "ticker": "SIE.DE",
+      "market_cap": 210288361472
+    },
+    {
+      "ticker": "SU.PA",
+      "market_cap": 158216978432
+    }
+  ],
+  "Financial Services:Insurance - Diversified:GLOBAL": [
+    {
+      "ticker": "BRK-B",
+      "market_cap": 1023976275968
+    },
+    {
+      "ticker": "ALV.DE",
+      "market_cap": 140563496960
+    },
+    {
+      "ticker": "CS.PA",
+      "market_cap": 79761899520
+    }
+  ],
+  "Basic Materials:Chemicals:GLOBAL": [
+    {
+      "ticker": "051910.KS",
+      "market_cap": 27787662458880
+    },
+    {
+      "ticker": "BAS.DE",
+      "market_cap": 44782231552
+    }
+  ],
+  "Healthcare:Drug Manufacturers - General:GLOBAL": [
+    {
+      "ticker": "LLY",
+      "market_cap": 962434170880
+    },
+    {
+      "ticker": "JNJ",
+      "market_cap": 539746172928
+    },
+    {
+      "ticker": "ABBV",
+      "market_cap": 385461190656
+    },
+    {
+      "ticker": "MRK",
+      "market_cap": 287956828160
+    },
+    {
+      "ticker": "AZN.L",
+      "market_cap": 203595333632
+    }
+  ],
+  "Consumer Cyclical:Footwear & Accessories:GLOBAL": [
+    {
+      "ticker": "NKE",
+      "market_cap": 64655527936
+    },
+    {
+      "ticker": "ADS.DE",
+      "market_cap": 29138429952
+    }
+  ],
+  "Technology:Semiconductors:GLOBAL": [
+    {
+      "ticker": "000660.KS",
+      "market_cap": 1675257630949376
+    },
+    {
+      "ticker": "NVDA",
+      "market_cap": 5230404042752
+    },
+    {
+      "ticker": "AVGO",
+      "market_cap": 2260472692736
+    },
+    {
+      "ticker": "AMD",
+      "market_cap": 871753777152
+    },
+    {
+      "ticker": "INTC",
+      "market_cap": 574572331008
+    }
+  ],
+  "Communication Services:Internet Content & Information:GLOBAL": [
+    {
+      "ticker": "035420.KS",
+      "market_cap": 41930490642432
+    },
+    {
+      "ticker": "035720.KS",
+      "market_cap": 18751099502592
+    },
+    {
+      "ticker": "GOOGL",
+      "market_cap": 4412020883456
+    },
+    {
+      "ticker": "0700.HK",
+      "market_cap": 4209559207936
+    },
+    {
+      "ticker": "META",
+      "market_cap": 1564303294464
+    }
+  ],
+  "Consumer Cyclical:Internet Retail:GLOBAL": [
+    {
+      "ticker": "AMZN",
+      "market_cap": 2745806094336
+    },
+    {
+      "ticker": "9988.HK",
+      "market_cap": 2429842882560
+    }
+  ],
+  "Financial Services:Financial Data & Stock Exchanges:GLOBAL": [
+    {
+      "ticker": "0388.HK",
+      "market_cap": 517494341632
+    },
+    {
+      "ticker": "LSEG.L",
+      "market_cap": 43145965568
+    }
+  ],
+  "Technology:Electronic Components:GLOBAL": [
+    {
+      "ticker": "2382.HK",
+      "market_cap": 90015858688
+    }
+  ],
+  "Technology:Consumer Electronics:GLOBAL": [
+    {
+      "ticker": "005930.KS",
+      "market_cap": 2367246118682624
+    },
+    {
+      "ticker": "003550.KS",
+      "market_cap": 21588447592448
+    },
+    {
+      "ticker": "6758.T",
+      "market_cap": 21381274140672
+    },
+    {
+      "ticker": "AAPL",
+      "market_cap": 4628353122304
+    }
+  ],
+  "Industrials:Electrical Equipment & Parts:GLOBAL": [
+    {
+      "ticker": "006400.KS",
+      "market_cap": 47373564772352
+    },
+    {
+      "ticker": "WEGE3.SA",
+      "market_cap": 176728342528
+    }
+  ],
+  "Consumer Defensive:Beverages - Wineries & Distilleries:GLOBAL": [
+    {
+      "ticker": "DGE.L",
+      "market_cap": 32842569728
+    }
+  ],
+  "Industrials:Specialty Business Services:GLOBAL": [
+    {
+      "ticker": "REL.L",
+      "market_cap": 43538894848
+    }
+  ],
+  "Energy:Thermal Coal:GLOBAL": [
+    {
+      "ticker": "ADANIENT.NS",
+      "market_cap": 4013887062016
+    },
+    {
+      "ticker": "COALINDIA.NS",
+      "market_cap": 2910656659456
+    }
+  ],
+  "Industrials:Marine Shipping:GLOBAL": [
+    {
+      "ticker": "ADANIPORTS.NS",
+      "market_cap": 4155881553920
+    }
+  ],
+  "Healthcare:Medical Care Facilities:GLOBAL": [
+    {
+      "ticker": "APOLLOHOSP.NS",
+      "market_cap": 1192046755840
+    }
+  ],
+  "Basic Materials:Agricultural Inputs:GLOBAL": [
+    {
+      "ticker": "UPL.NS",
+      "market_cap": 546095824896
+    }
+  ],
+  "Basic Materials:Aluminum:GLOBAL": [
+    {
+      "ticker": "HINDALCO.NS",
+      "market_cap": 2546754912256
+    }
+  ],
+  "Consumer Defensive:Beverages - Brewers:GLOBAL": [
+    {
+      "ticker": "ABEV3.SA",
+      "market_cap": 251654733824
+    }
+  ],
+  "Industrials:Rental & Leasing Services:GLOBAL": [
+    {
+      "ticker": "RENT3.SA",
+      "market_cap": 44981268480
+    }
+  ],
+  "Technology:Scientific & Technical Instruments:GLOBAL": [
+    {
+      "ticker": "6861.T",
+      "market_cap": 19554801549312
+    }
+  ],
+  "Industrials:Conglomerates:GLOBAL": [
+    {
+      "ticker": "6501.T",
+      "market_cap": 23733198651392
+    },
+    {
+      "ticker": "HON",
+      "market_cap": 148613840896
+    }
+  ],
+  "Consumer Cyclical:Auto Parts:GLOBAL": [
+    {
+      "ticker": "6902.T",
+      "market_cap": 5184674070528
+    }
+  ],
+  "Energy:Oil & Gas Midstream:GLOBAL": [
+    {
+      "ticker": "ENB.TO",
+      "market_cap": 172424658944
+    }
+  ],
+  "Industrials:Railroads:GLOBAL": [
+    {
+      "ticker": "CP.TO",
+      "market_cap": 112165494784
+    },
+    {
+      "ticker": "CNR.TO",
+      "market_cap": 102715580416
+    }
+  ],
+  "Technology:Software - Infrastructure:GLOBAL": [
+    {
+      "ticker": "MSFT",
+      "market_cap": 3209009561600
+    },
+    {
+      "ticker": "ORCL",
+      "market_cap": 669716119552
+    },
+    {
+      "ticker": "PANW",
+      "market_cap": 229440012288
+    }
+  ],
+  "Healthcare:Healthcare Plans:GLOBAL": [
+    {
+      "ticker": "UNH",
+      "market_cap": 350280351744
+    },
+    {
+      "ticker": "CI",
+      "market_cap": 72173699072
+    }
+  ],
+  "Consumer Defensive:Discount Stores:GLOBAL": [
+    {
+      "ticker": "WMT",
+      "market_cap": 923455520768
+    },
+    {
+      "ticker": "COST",
+      "market_cap": 427975475200
+    }
+  ],
+  "Consumer Defensive:Beverages - Non-Alcoholic:GLOBAL": [
+    {
+      "ticker": "KO",
+      "market_cap": 338949570560
+    },
+    {
+      "ticker": "PEP",
+      "market_cap": 194556706816
+    }
+  ],
+  "Healthcare:Diagnostics & Research:GLOBAL": [
+    {
+      "ticker": "TMO",
+      "market_cap": 175304998912
+    },
+    {
+      "ticker": "DHR",
+      "market_cap": 123378581504
+    }
+  ],
+  "Consumer Cyclical:Restaurants:GLOBAL": [
+    {
+      "ticker": "MCD",
+      "market_cap": 195534749696
+    },
+    {
+      "ticker": "SBUX",
+      "market_cap": 110835818496
+    }
+  ],
+  "Technology:Communication Equipment:GLOBAL": [
+    {
+      "ticker": "CSCO",
+      "market_cap": 497665245184
+    }
+  ],
+  "Healthcare:Medical Devices:GLOBAL": [
+    {
+      "ticker": "ABT",
+      "market_cap": 152077697024
+    },
+    {
+      "ticker": "SYK",
+      "market_cap": 113551466496
+    },
+    {
+      "ticker": "BSX",
+      "market_cap": 71731503104
+    }
+  ],
+  "Industrials:Integrated Freight & Logistics:GLOBAL": [
+    {
+      "ticker": "UPS",
+      "market_cap": 93050183680
+    }
+  ],
+  "Industrials:Farm & Heavy Construction Machinery:GLOBAL": [
+    {
+      "ticker": "CAT",
+      "market_cap": 426001530880
+    },
+    {
+      "ticker": "DE",
+      "market_cap": 157662986240
+    }
+  ],
+  "Industrials:Aerospace & Defense:GLOBAL": [
+    {
+      "ticker": "GE",
+      "market_cap": 326916767744
+    },
+    {
+      "ticker": "BA",
+      "market_cap": 170166894592
+    }
+  ],
+  "Financial Services:Asset Management:GLOBAL": [
+    {
+      "ticker": "BLK",
+      "market_cap": 153060704256
+    }
+  ],
+  "Technology:Semiconductor Equipment & Materials:GLOBAL": [
+    {
+      "ticker": "LRCX",
+      "market_cap": 421479940096
+    },
+    {
+      "ticker": "AMAT",
+      "market_cap": 392859058176
+    }
+  ],
+  "Consumer Cyclical:Travel Services:GLOBAL": [
+    {
+      "ticker": "BKNG",
+      "market_cap": 129017266176
+    }
+  ],
+  "Consumer Defensive:Confectioners:GLOBAL": [
+    {
+      "ticker": "MDLZ",
+      "market_cap": 79143428096
+    }
+  ],
+  "Healthcare:Medical Instruments & Supplies:GLOBAL": [
+    {
+      "ticker": "ISRG",
+      "market_cap": 142019297280
+    }
+  ],
+  "Financial Services:Insurance - Property & Casualty:GLOBAL": [
+    {
+      "ticker": "CB",
+      "market_cap": 122175930368
+    }
+  ],
+  "Real Estate:REIT - Industrial:GLOBAL": [
+    {
+      "ticker": "PLD",
+      "market_cap": 131846569984
+    }
+  ],
+  "Communication Services:Entertainment:GLOBAL": [
+    {
+      "ticker": "NFLX",
+      "market_cap": 345685524480
+    },
+    {
+      "ticker": "DIS",
+      "market_cap": 175101132800
+    }
+  ],
+  "Energy:Oil & Gas E&P:GLOBAL": [
+    {
+      "ticker": "COP",
+      "market_cap": 143734325248
+    },
+    {
+      "ticker": "EOG",
+      "market_cap": 74850287616
+    }
+  ],
+  "Energy:Oil & Gas Equipment & Services:GLOBAL": [
+    {
+      "ticker": "SLB",
+      "market_cap": 84396007424
+    }
+  ]
+}

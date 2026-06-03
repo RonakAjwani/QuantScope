@@ -1,10 +1,11 @@
 import type { Metadata } from "next";
 import "./globals.css";
-import AppShell from "@/components/AppShell";
+import AppShellWrapper from "@/components/AppShellWrapper";
 
 export const metadata: Metadata = {
-  title: "QuantScope — Financial Intelligence Platform",
-  description: "Research-grade data science platform for financial markets. EDA, feature engineering, ML signals, backtesting, and forecasting.",
+  title: "QuantScope — Stock Research Workstation",
+  description:
+    "Research-grade single-ticker analysis platform. Backtest strategy ideas on historical data, compare peers, and interpret results with honest risk metrics.",
 };
 
 export default function RootLayout({
@@ -15,7 +16,7 @@ export default function RootLayout({
   return (
     <html lang="en" suppressHydrationWarning>
       <body>
-        <AppShell>{children}</AppShell>
+        <AppShellWrapper>{children}</AppShellWrapper>
       </body>
     </html>
   );

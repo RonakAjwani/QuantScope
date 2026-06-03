@@ -4,7 +4,8 @@ import { useEffect, useState } from 'react';
 import { useApp } from '@/components/AppShell';
 import MetricCard from '@/components/MetricCard';
 import PlotlyChart from '@/components/PlotlyChart';
-import { fetchOHLCV, fetchEDA, fetchACF, fetchQuality, fetchDistribution } from '@/lib/api';
+import { EmptyTicker, LoadingState, ErrorState } from '@/components/StatusStates';
+import { fetchOHLCV, fetchEDA, fetchACF, fetchQuality, fetchDistribution, getErrorMessage } from '@/lib/api';
 
 type TabType = 'eda' | 'table';
 
@@ -16,11 +17,13 @@ export default function DataPage() {
   const [acf, setAcf] = useState<Record<string, unknown> | null>(null);
   const [quality, setQuality] = useState<Record<string, unknown> | null>(null);
   const [dist, setDist] = useState<Record<string, unknown> | null>(null);
-  const [loading, setLoading] = useState(true);
+  const [loading, setLoading] = useState(false);
+  const [error, setError] = useState('');
 
   useEffect(() => {
     if (!ticker) return;
     setLoading(true);
+    setError('');
     Promise.all([
       fetchOHLCV(ticker, period).catch(() => null),
       fetchEDA(ticker).catch(() => null),
@@ -28,16 +31,15 @@ export default function DataPage() {
       fetchQuality(ticker).catch(() => null),
       fetchDistribution(ticker).catch(() => null),
     ]).then(([o, e, a, q, d]) => {
-      setOhlcv(o);
-      setEda(e);
-      setAcf(a);
-      setQuality(q);
-      setDist(d);
+      setOhlcv(o); setEda(e); setAcf(a); setQuality(q); setDist(d);
+      if (!o && !e) setError('Failed to load data for this ticker.');
       setLoading(false);
-    }).catch(() => setLoading(false));
+    }).catch((err) => { setError(getErrorMessage(err)); setLoading(false); });
   }, [ticker, period]);
 
-  if (loading) return <div className="loading"><div className="spinner" />Loading EDA...</div>;
+  if (!ticker) return <EmptyTicker message="Search for a stock in the sidebar to view data analysis." />;
+  if (loading) return <LoadingState message="Loading EDA…" />;
+  if (error) return <ErrorState message={error} onRetry={() => window.location.reload()} />;
 
   const d = (eda as { distribution: Record<string, number> })?.distribution;
   const q = quality as { quality_score: number; total_rows: number; completeness_pct: number; trading_days_gaps: unknown[] } | null;

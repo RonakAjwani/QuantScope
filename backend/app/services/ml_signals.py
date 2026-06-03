@@ -10,8 +10,13 @@ from sklearn.model_selection import TimeSeriesSplit
 
 from app.ml.logistic import LogisticSignalModel
 from app.ml.xgboost_model import XGBoostSignalModel
-from app.ml.lstm_model import LSTMSignalModel
 from app.ml.isolation_forest import AnomalyDetector
+
+try:
+    from app.ml.lstm_model import LSTMSignalModel
+    _HAS_LSTM = True
+except ImportError:
+    _HAS_LSTM = False
 from app.services.feature_engineering import (
     generate_features_for_ticker,
     get_feature_columns,
@@ -103,8 +108,12 @@ def _get_model(model_type: str, **kwargs):
     elif model_type == "lightgbm":
         return XGBoostSignalModel(use_lightgbm=True, **kwargs)
     elif model_type == "lstm":
+        if not _HAS_LSTM:
+            raise RuntimeError("PyTorch is not installed. Install with: pip install torch")
         return LSTMSignalModel(use_gru=False, **kwargs)
     elif model_type == "gru":
+        if not _HAS_LSTM:
+            raise RuntimeError("PyTorch is not installed. Install with: pip install torch")
         return LSTMSignalModel(use_gru=True, **kwargs)
     else:
         raise ValueError(f"Unknown model type: {model_type}")

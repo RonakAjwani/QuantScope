@@ -4,7 +4,8 @@ import { useEffect, useState } from 'react';
 import { useApp } from '@/components/AppShell';
 import MetricCard from '@/components/MetricCard';
 import PlotlyChart from '@/components/PlotlyChart';
-import { runForecast, fetchDecomposition } from '@/lib/api';
+import { EmptyTicker, ErrorState } from '@/components/StatusStates';
+import { runForecast, fetchDecomposition, getErrorMessage } from '@/lib/api';
 
 const MODELS = ['prophet', 'sarima', 'lstm'];
 
@@ -14,7 +15,8 @@ export default function ForecastPage() {
   const [result, setResult] = useState<Record<string, unknown> | null>(null);
   const [decomp, setDecomp] = useState<Record<string, unknown> | null>(null);
   const [loading, setLoading] = useState(false);
-  const [decompLoading, setDecompLoading] = useState(true);
+  const [decompLoading, setDecompLoading] = useState(false);
+  const [error, setError] = useState('');
 
   // Auto-load decomposition
   useEffect(() => {
@@ -25,11 +27,12 @@ export default function ForecastPage() {
 
   const handleRun = async () => {
     setLoading(true);
+    setError('');
     try {
       const r = await runForecast({ ticker, model_type: modelType, horizon: 30 });
       setResult(r);
     } catch (e) {
-      console.error(e);
+      setError(getErrorMessage(e));
     }
     setLoading(false);
   };
@@ -39,8 +42,11 @@ export default function ForecastPage() {
   const metrics = result?.metrics as Record<string, number> | undefined;
   const dec = decomp as { dates: string[]; observed: number[]; trend: number[]; seasonal: number[]; residual: number[] } | null;
 
+  if (!ticker) return <EmptyTicker message="Search for a stock in the sidebar to run forecasts." />;
+
   return (
     <>
+      {error && <ErrorState message={error} onRetry={handleRun} />}
       <div className="page-header">
         <h1 className="page-title">Time Series Forecasting</h1>
         <div className="flex-row">
@@ -79,7 +85,7 @@ export default function ForecastPage() {
               x: [...forecast.dates, ...[...forecast.dates].reverse()],
               y: [...forecast.upper_ci, ...[...(forecast.lower_ci || [])].reverse()],
               type: 'scatter' as Plotly.PlotType,
-              fill: 'toself',
+              fill: 'toself' as const,
               fillcolor: 'rgba(37,99,235,0.12)',
               line: { color: 'transparent' },
               name: '95% CI',
