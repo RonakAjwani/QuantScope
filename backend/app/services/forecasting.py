@@ -5,9 +5,23 @@ Prophet, SARIMA, and LSTM-based forecasting with decomposition and error metrics
 
 import numpy as np
 import pandas as pd
-import torch
-import torch.nn as nn
-from prophet import Prophet
+
+try:
+    import torch
+    import torch.nn as nn
+    _HAS_TORCH = True
+except ImportError:
+    torch = None  # type: ignore[assignment]
+    nn = None  # type: ignore[assignment]
+    _HAS_TORCH = False
+
+try:
+    from prophet import Prophet
+    _HAS_PROPHET = True
+except ImportError:
+    Prophet = None  # type: ignore[assignment]
+    _HAS_PROPHET = False
+
 from statsmodels.tsa.seasonal import STL
 from statsmodels.tsa.statespace.sarimax import SARIMAX
 from sklearn.preprocessing import MinMaxScaler
@@ -71,6 +85,10 @@ def forecast_prophet(
     horizon: int = 30,
 ) -> dict:
     """Facebook Prophet forecast with confidence intervals."""
+    if not _HAS_PROPHET:
+        raise RuntimeError(
+            "Prophet is not installed. Install it with: pip install prophet"
+        )
     close = df["close"].dropna()
 
     # Prophet requires columns: ds, y
@@ -189,21 +207,23 @@ def forecast_sarima(
 # LSTM FORECAST (Regression)
 # ─────────────────────────────────────────────
 
-class _LSTMForecaster(nn.Module):
-    def __init__(self, input_size=1, hidden_size=50, num_layers=2, dropout=0.2):
-        super().__init__()
-        self.lstm = nn.LSTM(
-            input_size=input_size,
-            hidden_size=hidden_size,
-            num_layers=num_layers,
-            batch_first=True,
-            dropout=dropout if num_layers > 1 else 0,
-        )
-        self.fc = nn.Linear(hidden_size, 1)
+# Only define LSTM class if torch is available
+if _HAS_TORCH:
+    class _LSTMForecaster(nn.Module):
+        def __init__(self, input_size=1, hidden_size=50, num_layers=2, dropout=0.2):
+            super().__init__()
+            self.lstm = nn.LSTM(
+                input_size=input_size,
+                hidden_size=hidden_size,
+                num_layers=num_layers,
+                batch_first=True,
+                dropout=dropout if num_layers > 1 else 0,
+            )
+            self.fc = nn.Linear(hidden_size, 1)
 
-    def forward(self, x):
-        out, _ = self.lstm(x)
-        return self.fc(out[:, -1, :])
+        def forward(self, x):
+            out, _ = self.lstm(x)
+            return self.fc(out[:, -1, :])
 
 
 def forecast_lstm(
@@ -215,6 +235,10 @@ def forecast_lstm(
     learning_rate: float = 0.001,
 ) -> dict:
     """PyTorch LSTM regression forecast."""
+    if not _HAS_TORCH:
+        raise RuntimeError(
+            "PyTorch is not installed. Install it with: pip install torch"
+        )
     close = df["close"].dropna().values.reshape(-1, 1)
     device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
 

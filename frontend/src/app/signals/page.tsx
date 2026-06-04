@@ -4,6 +4,7 @@ import { useState } from 'react';
 import { useApp } from '@/components/AppShell';
 import MetricCard from '@/components/MetricCard';
 import PlotlyChart from '@/components/PlotlyChart';
+import { EmptyTicker } from '@/components/StatusStates';
 import { trainModel, fetchAnomalies } from '@/lib/api';
 
 const MODEL_TYPES = ['logistic', 'xgboost', 'lightgbm'];
@@ -64,6 +65,8 @@ export default function SignalsPage() {
     num_features: number;
   } | undefined;
   const accuracyCtx = tm ? getAccuracyContext(tm.accuracy) : null;
+
+  if (!ticker) return <EmptyTicker message="Search for a stock in the sidebar to train ML models." />;
 
   return (
     <>

@@ -101,13 +101,15 @@ async def fetch_ohlcv(
 
         df = yf_ticker.history(period=period, interval=interval, auto_adjust=True)
 
-        # Fallback for 1D on regular stocks: if empty (weekend/holiday),
-        # fetch 5D and show the most recent trading day's bars
+        # Fallback for 1D on regular stocks: if empty (weekend/holiday/after-hours),
+        # try broader windows to find the most recent trading session's bars.
         if df.empty and period.lower() == '1d' and not crypto:
-            df = yf_ticker.history(period='5d', interval='5m', auto_adjust=True)
-            if not df.empty:
-                last_date = df.index[-1].date()
-                df = df[df.index.date == last_date]
+            for fb_period, fb_interval in [('5d', '5m'), ('5d', '15m'), ('10d', '15m')]:
+                df = yf_ticker.history(period=fb_period, interval=fb_interval, auto_adjust=True)
+                if not df.empty:
+                    last_date = df.index[-1].date()
+                    df = df[df.index.date == last_date]
+                    break
 
         if df.empty:
             raise ValueError(f"No intraday data for {ticker} (period={period})")

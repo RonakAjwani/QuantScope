@@ -2,7 +2,7 @@
 
 # Web framework
 fastapi[standard]
-uvicorn
+uvicorn[standard]
 
 # Data & Finance
 yfinance
@@ -16,16 +16,12 @@ scikit-learn
 xgboost
 lightgbm
 
-# Deep Learning
-torch
-torchvision
-
-# Time Series Forecasting
-prophet
-statsmodels
-
 # Technical Indicators
 TA-Lib
+
+# Time Series Forecasting
+statsmodels
+prophet
 
 # Visualization (for PDF report charts)
 matplotlib
@@ -39,4 +35,9 @@ weasyprint
 # Utilities
 python-multipart
 pydantic
+pydantic-settings
 httpx
+
+# ── Optional heavy deps ──
+# Install separately if needed:
+#   pip install torch torchvision   # LSTM forecasting (~800MB)

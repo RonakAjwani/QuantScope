@@ -194,7 +194,7 @@ export default function Sidebar({ ticker, onTickerChange, period, onPeriodChange
       </div>
 
       <div className="sidebar-group" style={{ marginTop: 'auto' }}>
-        <div className="body-sm text-tertiary">QuantScope v0.1</div>
+        <div className="body-sm text-tertiary">QuantScope v1.0</div>
       </div>
     </aside>
   );

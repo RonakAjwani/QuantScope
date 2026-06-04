@@ -4,6 +4,7 @@ import { useState } from 'react';
 import { useApp } from '@/components/AppShell';
 import MetricCard from '@/components/MetricCard';
 import PlotlyChart from '@/components/PlotlyChart';
+import { EmptyTicker } from '@/components/StatusStates';
 import { runBacktest } from '@/lib/api';
 
 export default function BacktestPage() {
@@ -36,8 +37,11 @@ export default function BacktestPage() {
   const trades = bt?.trade_log as Array<Record<string, unknown>> | undefined;
   const mcHist = mc?.histogram as { bins: number[]; counts: number[] } | undefined;
 
+  if (!ticker) return <EmptyTicker message="Search for a stock in the sidebar to run backtests." />;
+
   return (
     <>
+      <div className="disclaimer">Backtesting shows how a strategy would have performed on historical data. Past performance does not guarantee future results. All strategies are simulated with simplified assumptions — no real trades are executed.</div>
       <div className="page-header">
         <h1 className="page-title">Backtesting Engine</h1>
         <div className="flex-row">

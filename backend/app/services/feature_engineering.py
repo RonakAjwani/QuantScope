@@ -6,7 +6,10 @@ feature importance (RF + XGBoost), and PCA dimensionality reduction.
 
 import numpy as np
 import pandas as pd
-import talib
+try:
+    import talib  # noqa: F401 — optional, not used in Phase 1 strategy templates
+except ImportError:
+    talib = None  # type: ignore[assignment]
 from sklearn.ensemble import RandomForestClassifier
 from sklearn.decomposition import PCA
 from sklearn.preprocessing import StandardScaler
