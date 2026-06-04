@@ -2,15 +2,26 @@ FROM python:3.12-slim
 
 WORKDIR /app
 
-# System deps for WeasyPrint PDF generation
+# System deps: TA-Lib C library + WeasyPrint rendering
 RUN apt-get update && apt-get install -y --no-install-recommends \
     build-essential \
+    wget \
     libpango-1.0-0 \
     libpangocairo-1.0-0 \
     libgdk-pixbuf-2.0-0 \
     libffi-dev \
     libcairo2 \
     && rm -rf /var/lib/apt/lists/*
+
+# TA-Lib C library (required for technical indicator generation)
+RUN wget -q https://github.com/TA-Lib/ta-lib/releases/download/v0.6.4/ta-lib-0.6.4-src.tar.gz \
+    && tar -xzf ta-lib-0.6.4-src.tar.gz \
+    && cd ta-lib-0.6.4 \
+    && ./configure --prefix=/usr \
+    && make -j$(nproc) \
+    && make install \
+    && cd .. \
+    && rm -rf ta-lib-0.6.4 ta-lib-0.6.4-src.tar.gz
 
 # Install Python deps
 COPY requirements.txt .
@@ -20,5 +31,8 @@ RUN pip install --no-cache-dir -r requirements.txt
 COPY . .
 
 EXPOSE 8000
+
+HEALTHCHECK --interval=30s --timeout=5s --start-period=10s --retries=3 \
+    CMD python -c "import httpx; httpx.get('http://localhost:8000/api/health').raise_for_status()"
 
 CMD ["uvicorn", "app.main:app", "--host", "0.0.0.0", "--port", "8000"]

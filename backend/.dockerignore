@@ -1,0 +1,12 @@
+venv/
+__pycache__/
+.pytest_cache/
+.env
+.env.local
+*.pyc
+*.pyo
+data/*.parquet
+data/peers_map.json
+reports/*.pdf
+saved_models/
+.git/

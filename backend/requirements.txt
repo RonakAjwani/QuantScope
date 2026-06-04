@@ -16,6 +16,9 @@ scikit-learn
 xgboost
 lightgbm
 
+# Technical Indicators
+TA-Lib
+
 # Time Series Forecasting
 statsmodels
 prophet
@@ -38,4 +41,3 @@ httpx
 # ── Optional heavy deps ──
 # Install separately if needed:
 #   pip install torch torchvision   # LSTM forecasting (~800MB)
-#   pip install TA-Lib              # Requires C library; not used in Phase 1
