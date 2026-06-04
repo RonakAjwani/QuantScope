@@ -7,7 +7,7 @@ import PlotlyChart from '@/components/PlotlyChart';
 import { EmptyTicker, ErrorState } from '@/components/StatusStates';
 import { runForecast, fetchDecomposition, getErrorMessage } from '@/lib/api';
 
-const MODELS = ['prophet', 'sarima', 'lstm'];
+const MODELS = ['prophet', 'sarima'];
 
 export default function ForecastPage() {
   const { ticker } = useApp();

@@ -3,6 +3,7 @@ QuantScope — FastAPI Application Entry Point
 """
 
 import logging
+from contextlib import asynccontextmanager
 
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
@@ -17,6 +18,19 @@ logging.basicConfig(
 )
 logger = logging.getLogger("quantscope")
 
+
+# ── Lifespan ──
+@asynccontextmanager
+async def lifespan(app: FastAPI):
+    logger.info("─" * 50)
+    logger.info("%s v%s starting", settings.app_name, settings.app_version)
+    logger.info("  debug     = %s", settings.debug)
+    logger.info("  log_level = %s", settings.log_level)
+    logger.info("  origins   = %s", settings.cors_origins)
+    logger.info("─" * 50)
+    yield
+
+
 # ── Create App ──
 app = FastAPI(
     title=settings.app_name,
@@ -24,6 +38,7 @@ app = FastAPI(
     description="Research-grade stock analysis workstation",
     docs_url="/docs" if settings.debug else None,
     redoc_url="/redoc" if settings.debug else None,
+    lifespan=lifespan,
 )
 
 # ── CORS ──
@@ -34,17 +49,6 @@ app.add_middleware(
     allow_methods=["*"],
     allow_headers=["*"],
 )
-
-
-# ── Startup ──
-@app.on_event("startup")
-async def startup_log():
-    logger.info("─" * 50)
-    logger.info("%s v%s starting", settings.app_name, settings.app_version)
-    logger.info("  debug     = %s", settings.debug)
-    logger.info("  log_level = %s", settings.log_level)
-    logger.info("  origins   = %s", settings.cors_origins)
-    logger.info("─" * 50)
 
 
 # ── Health Check ──
