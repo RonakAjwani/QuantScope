@@ -6,11 +6,12 @@ Endpoints for model training, prediction, evaluation, and comparison.
 import traceback
 import logging
 
-from fastapi import APIRouter, HTTPException, Query
+from fastapi import APIRouter, HTTPException, Query, Request
 from typing import Optional
 from pydantic import BaseModel, Field
 
 from app.services.ml_signals import train_model, detect_anomalies, compare_models
+from app.limiter import limiter
 
 logger = logging.getLogger(__name__)
 
@@ -20,7 +21,7 @@ router = APIRouter()
 
 class TrainRequest(BaseModel):
     ticker: str
-    model_type: str = Field(default="xgboost", pattern="^(logistic|xgboost|lightgbm|lstm|gru)$")
+    model_type: str = Field(default="xgboost", pattern="^(logistic|xgboost|lightgbm)$")
     start_date: Optional[str] = None
     end_date: Optional[str] = None
     forward_days: int = Field(default=5, ge=1, le=30)
@@ -44,24 +45,25 @@ class CompareRequest(BaseModel):
 # ─────────────────────────────────────────────
 
 @router.post("/train")
-async def api_train_model(request: TrainRequest):
+@limiter.limit("30/minute")
+async def api_train_model(request: Request, body: TrainRequest):
     """Train a selected ML model and return metrics + predictions."""
     try:
         result = await train_model(
-            ticker=request.ticker,
-            model_type=request.model_type,
-            start_date=request.start_date,
-            end_date=request.end_date,
-            forward_days=request.forward_days,
-            buy_threshold=request.buy_threshold,
-            sell_threshold=request.sell_threshold,
-            train_ratio=request.train_ratio,
+            ticker=body.ticker,
+            model_type=body.model_type,
+            start_date=body.start_date,
+            end_date=body.end_date,
+            forward_days=body.forward_days,
+            buy_threshold=body.buy_threshold,
+            sell_threshold=body.sell_threshold,
+            train_ratio=body.train_ratio,
         )
         return result
     except ValueError as e:
         raise HTTPException(status_code=400, detail=str(e))
     except Exception as e:
-        logger.error(f"Training failed for {request.ticker}: {e}")
+        logger.error(f"Training failed for {body.ticker}: {e}")
         logger.error(traceback.format_exc())
         raise HTTPException(status_code=500, detail=f"Training failed: {str(e)}")
 
@@ -71,17 +73,18 @@ async def api_train_model(request: TrainRequest):
 # ─────────────────────────────────────────────
 
 @router.post("/compare")
-async def api_compare_models(request: CompareRequest):
+@limiter.limit("30/minute")
+async def api_compare_models(request: Request, body: CompareRequest):
     """Train and compare multiple models on the same data."""
     try:
         result = await compare_models(
-            ticker=request.ticker,
-            start_date=request.start_date,
-            end_date=request.end_date,
-            model_types=request.model_types,
-            forward_days=request.forward_days,
-            buy_threshold=request.buy_threshold,
-            sell_threshold=request.sell_threshold,
+            ticker=body.ticker,
+            start_date=body.start_date,
+            end_date=body.end_date,
+            model_types=body.model_types,
+            forward_days=body.forward_days,
+            buy_threshold=body.buy_threshold,
+            sell_threshold=body.sell_threshold,
         )
         return result
     except ValueError as e:
@@ -95,7 +98,9 @@ async def api_compare_models(request: CompareRequest):
 # ─────────────────────────────────────────────
 
 @router.get("/anomalies/{ticker}")
+@limiter.limit("60/minute")
 async def api_anomalies(
+    request: Request,
     ticker: str,
     start_date: Optional[str] = None,
     end_date: Optional[str] = None,

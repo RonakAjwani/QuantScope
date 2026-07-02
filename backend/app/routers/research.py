@@ -9,7 +9,7 @@ peer comparison, and transaction cost information.  Registered at
 import logging
 import traceback
 
-from fastapi import APIRouter, HTTPException
+from fastapi import APIRouter, HTTPException, Request
 from pydantic import BaseModel, Field
 
 from app.strategies.registry import list_strategies, get_strategy
@@ -19,6 +19,7 @@ from app.services.strategy_backtesting import (
     get_cost_explanation,
 )
 from app.services.peer_comparison import resolve_peers
+from app.limiter import limiter
 
 logger = logging.getLogger(__name__)
 router = APIRouter()
@@ -59,7 +60,8 @@ async def api_list_templates():
 
 
 @router.post("/backtest")
-async def api_run_strategy_backtest(request: StrategyBacktestRequest):
+@limiter.limit("30/minute")
+async def api_run_strategy_backtest(request: Request, body: StrategyBacktestRequest):
     """
     Run a single strategy backtest for a ticker + template + preset.
 
@@ -68,18 +70,18 @@ async def api_run_strategy_backtest(request: StrategyBacktestRequest):
     """
     try:
         result = await run_strategy_backtest(
-            ticker=request.ticker,
-            template_id=request.template_id,
-            preset_id=request.preset_id,
-            params=request.params or None,
-            cost_pct=request.cost_pct,
-            initial_capital=request.initial_capital,
+            ticker=body.ticker,
+            template_id=body.template_id,
+            preset_id=body.preset_id,
+            params=body.params or None,
+            cost_pct=body.cost_pct,
+            initial_capital=body.initial_capital,
         )
         return result
     except ValueError as e:
         raise HTTPException(status_code=400, detail=str(e))
     except Exception as e:
-        logger.error("Strategy backtest failed for %s: %s", request.ticker, e)
+        logger.error("Strategy backtest failed for %s: %s", body.ticker, e)
         logger.error(traceback.format_exc())
         raise HTTPException(
             status_code=500,
@@ -88,7 +90,8 @@ async def api_run_strategy_backtest(request: StrategyBacktestRequest):
 
 
 @router.post("/sensitivity")
-async def api_run_sensitivity_grid(request: SensitivityRequest):
+@limiter.limit("30/minute")
+async def api_run_sensitivity_grid(request: Request, body: SensitivityRequest):
     """
     Run parameter sensitivity grid within the specified preset.
 
@@ -97,17 +100,17 @@ async def api_run_sensitivity_grid(request: SensitivityRequest):
     """
     try:
         result = await run_sensitivity_grid(
-            ticker=request.ticker,
-            template_id=request.template_id,
-            preset_id=request.preset_id,
-            cost_pct=request.cost_pct,
-            initial_capital=request.initial_capital,
+            ticker=body.ticker,
+            template_id=body.template_id,
+            preset_id=body.preset_id,
+            cost_pct=body.cost_pct,
+            initial_capital=body.initial_capital,
         )
         return result
     except ValueError as e:
         raise HTTPException(status_code=400, detail=str(e))
     except Exception as e:
-        logger.error("Sensitivity grid failed for %s: %s", request.ticker, e)
+        logger.error("Sensitivity grid failed for %s: %s", body.ticker, e)
         logger.error(traceback.format_exc())
         raise HTTPException(
             status_code=500,

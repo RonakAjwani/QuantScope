@@ -6,6 +6,7 @@ Endpoints for ticker search, data fetching, EDA, and quality reports.
 import math
 
 from fastapi import APIRouter, HTTPException, Query
+from fastapi.responses import JSONResponse
 from typing import Optional
 
 from app.models.schemas import (
@@ -133,7 +134,9 @@ async def api_get_ohlcv(
         else:
             dates = [str(d.date()) for d in df.index]
 
-        return {
+        # Cache-Control: intraday data changes fast (60s), daily data is stable (300s)
+        max_age = 60 if is_intraday else 300
+        response_data = {
             "ticker": ticker,
             "period": period,
             "is_intraday": bool(is_intraday),
@@ -149,6 +152,10 @@ async def api_get_ohlcv(
             "close": [_safe_float(v) for v in df["close"]],
             "volume": [_safe_float(v, 2) for v in df["volume"]],
         }
+        return JSONResponse(
+            content=response_data,
+            headers={"Cache-Control": f"public, max-age={max_age}"},
+        )
     except ValueError as e:
         raise HTTPException(status_code=404, detail=str(e))
     except Exception as e:

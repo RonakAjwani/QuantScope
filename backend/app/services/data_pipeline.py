@@ -3,6 +3,8 @@ QuantScope — Data Pipeline & EDA Service
 Handles data ingestion via yfinance, Parquet caching, and EDA computations.
 """
 
+import asyncio
+import logging
 import numpy as np
 import pandas as pd
 import yfinance as yf
@@ -13,6 +15,28 @@ from statsmodels.tsa.stattools import acf, pacf
 from statsmodels.stats.diagnostic import acorr_ljungbox
 
 from app.config import settings, DATA_DIR
+
+logger = logging.getLogger(__name__)
+
+_YF_TIMEOUT = 10  # seconds — applied via asyncio.wait_for on blocking yfinance calls
+
+
+async def _yf_with_timeout(func, *args, **kwargs):
+    """Run a blocking yfinance function with a timeout.
+
+    yfinance operations are blocking (network I/O). We run them in a
+    thread via asyncio.to_thread and enforce a hard timeout via
+    asyncio.wait_for to prevent upstream hangs from blocking the API.
+    """
+    try:
+        return await asyncio.wait_for(
+            asyncio.to_thread(func, *args, **kwargs),
+            timeout=_YF_TIMEOUT,
+        )
+    except asyncio.TimeoutError:
+        raise TimeoutError(
+            f"yfinance call timed out after {_YF_TIMEOUT}s"
+        )
 
 
 # ─────────────────────────────────────────────

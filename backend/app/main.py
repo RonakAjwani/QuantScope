@@ -3,19 +3,38 @@ QuantScope — FastAPI Application Entry Point
 """
 
 import logging
+import sys
 from contextlib import asynccontextmanager
 
-from fastapi import FastAPI
+import numpy as np
+from fastapi import FastAPI, Request
 from fastapi.middleware.cors import CORSMiddleware
+from slowapi import _rate_limit_exceeded_handler
+from slowapi.errors import RateLimitExceeded
 
 from app.config import settings
+from app.limiter import limiter
 
-# ── Logging ──
-logging.basicConfig(
-    level=getattr(logging, settings.log_level.upper(), logging.INFO),
-    format="%(asctime)s  %(levelname)-8s  %(name)s  %(message)s",
-    datefmt="%H:%M:%S",
-)
+# ── Structured JSON Logging ──
+try:
+    from pythonjsonlogger import json as jsonlogger
+
+    handler = logging.StreamHandler()
+    formatter = jsonlogger.JsonFormatter(
+        fmt="%(asctime)s %(levelname)s %(name)s %(message)s",
+        datefmt="%Y-%m-%dT%H:%M:%S",
+    )
+    handler.setFormatter(formatter)
+    logging.root.handlers = [handler]
+    logging.root.setLevel(getattr(logging, settings.log_level.upper(), logging.INFO))
+except ImportError:
+    # Fallback to basic logging if python-json-logger not installed
+    logging.basicConfig(
+        level=getattr(logging, settings.log_level.upper(), logging.INFO),
+        format="%(asctime)s  %(levelname)-8s  %(name)s  %(message)s",
+        datefmt="%H:%M:%S",
+    )
+
 logger = logging.getLogger("quantscope")
 
 
@@ -27,6 +46,19 @@ async def lifespan(app: FastAPI):
     logger.info("  debug     = %s", settings.debug)
     logger.info("  log_level = %s", settings.log_level)
     logger.info("  origins   = %s", settings.cors_origins)
+
+    # ── TA-Lib fail-fast check ──
+    try:
+        import talib
+        talib.RSI(np.array([1.0, 2.0, 3.0, 4.0, 5.0]), timeperiod=2)
+        logger.info("  ta-lib    = OK")
+    except Exception as e:
+        logger.critical(
+            "TA-Lib C library not installed or broken: %s. "
+            "Feature engineering will fail. Shutting down.", e
+        )
+        sys.exit(1)
+
     logger.info("─" * 50)
     yield
 
@@ -40,6 +72,10 @@ app = FastAPI(
     redoc_url="/redoc" if settings.debug else None,
     lifespan=lifespan,
 )
+
+# ── Rate Limiting ──
+app.state.limiter = limiter
+app.add_exception_handler(RateLimitExceeded, _rate_limit_exceeded_handler)
 
 # ── CORS ──
 app.add_middleware(

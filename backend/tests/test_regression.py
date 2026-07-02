@@ -41,7 +41,7 @@ def baseline():
 @pytest.fixture(scope="module")
 def current_result():
     from app.services.backtesting import run_full_backtest
-    return asyncio.get_event_loop().run_until_complete(
+    return asyncio.run(
         run_full_backtest("AAPL", model_type="xgboost", monte_carlo_perms=100)
     )
 

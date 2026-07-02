@@ -1,4 +1,10 @@
 # QuantScope Backend Dependencies
+#
+# NOTE: This file is maintained manually until pip-compile is run
+# inside the production container. After running pip-compile on
+# requirements.in, replace this file with the generated output.
+#
+# See requirements.in for the human-maintained source.
 
 # Web framework
 fastapi[standard]
@@ -23,21 +29,14 @@ TA-Lib
 statsmodels
 prophet
 
-# Visualization (for PDF report charts)
-matplotlib
-seaborn
-plotly
-kaleido
+# Rate Limiting
+slowapi
 
-# PDF Report Generation
-weasyprint
+# Structured Logging
+python-json-logger
 
 # Utilities
 python-multipart
 pydantic
 pydantic-settings
 httpx
-
-# ── Optional heavy deps ──
-# Install separately if needed:
-#   pip install torch torchvision   # LSTM forecasting (~800MB)

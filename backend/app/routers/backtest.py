@@ -6,11 +6,12 @@ Endpoints for running backtests and Monte Carlo statistical tests.
 import traceback
 import logging
 
-from fastapi import APIRouter, HTTPException
+from fastapi import APIRouter, HTTPException, Request
 from typing import Optional
 from pydantic import BaseModel, Field
 
 from app.services.backtesting import run_full_backtest
+from app.limiter import limiter
 
 logger = logging.getLogger(__name__)
 
@@ -32,25 +33,27 @@ class BacktestRequest(BaseModel):
 
 
 @router.post("/run")
-async def api_run_backtest(request: BacktestRequest):
+@limiter.limit("30/minute")
+async def api_run_backtest(request: Request, body: BacktestRequest):
     """Run a full backtest with Monte Carlo permutation test."""
     try:
         result = await run_full_backtest(
-            ticker=request.ticker,
-            model_type=request.model_type,
-            start_date=request.start_date,
-            end_date=request.end_date,
-            forward_days=request.forward_days,
-            buy_threshold=request.buy_threshold,
-            sell_threshold=request.sell_threshold,
-            train_ratio=request.train_ratio,
-            initial_capital=request.initial_capital,
-            monte_carlo_perms=request.monte_carlo_perms,
+            ticker=body.ticker,
+            model_type=body.model_type,
+            start_date=body.start_date,
+            end_date=body.end_date,
+            forward_days=body.forward_days,
+            buy_threshold=body.buy_threshold,
+            sell_threshold=body.sell_threshold,
+            train_ratio=body.train_ratio,
+            initial_capital=body.initial_capital,
+            monte_carlo_perms=body.monte_carlo_perms,
         )
         return result
     except ValueError as e:
         raise HTTPException(status_code=400, detail=str(e))
     except Exception as e:
-        logger.error(f"Backtest failed for {request.ticker}: {e}")
+        logger.error(f"Backtest failed for {body.ticker}: {e}")
         logger.error(traceback.format_exc())
         raise HTTPException(status_code=500, detail=f"Backtest failed: {str(e)}")
+

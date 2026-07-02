@@ -2,18 +2,13 @@ FROM python:3.12-slim
 
 WORKDIR /app
 
-# System deps: TA-Lib C library + WeasyPrint rendering
+# System deps: TA-Lib C library (required for technical indicator generation)
 RUN apt-get update && apt-get install -y --no-install-recommends \
     build-essential \
     wget \
-    libpango-1.0-0 \
-    libpangocairo-1.0-0 \
-    libgdk-pixbuf-2.0-0 \
-    libffi-dev \
-    libcairo2 \
     && rm -rf /var/lib/apt/lists/*
 
-# TA-Lib C library (required for technical indicator generation)
+# TA-Lib C library
 RUN wget -q https://github.com/TA-Lib/ta-lib/releases/download/v0.6.4/ta-lib-0.6.4-src.tar.gz \
     && tar -xzf ta-lib-0.6.4-src.tar.gz \
     && cd ta-lib-0.6.4 \
@@ -22,6 +17,11 @@ RUN wget -q https://github.com/TA-Lib/ta-lib/releases/download/v0.6.4/ta-lib-0.6
     && make install \
     && cd .. \
     && rm -rf ta-lib-0.6.4 ta-lib-0.6.4-src.tar.gz
+
+# Clean up build tools (no longer needed after TA-Lib is compiled)
+RUN apt-get purge -y build-essential wget \
+    && apt-get autoremove -y \
+    && rm -rf /var/lib/apt/lists/*
 
 # Install Python deps
 COPY requirements.txt .

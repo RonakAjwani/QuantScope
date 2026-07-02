@@ -17,7 +17,7 @@ def features_df():
     import asyncio
     from app.services.feature_engineering import generate_features_for_ticker
 
-    return asyncio.get_event_loop().run_until_complete(
+    return asyncio.run(
         generate_features_for_ticker("AAPL")
     )
 
